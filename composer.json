@@ -1,0 +1,25 @@
+{
+    "name": "image-gallery-cms/core",
+    "description": "Image Gallery CMS with automatic enrichment and EXIF data extraction",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-gd": "*",
+        "ext-exif": "*"
+    },
+    "require-dev": {
+        "giorgiosironi/eris": "^0.14",
+        "phpunit/phpunit": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "ImageGalleryCMS\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ImageGalleryCMS\\Tests\\": "tests/"
+        }
+    }
+}

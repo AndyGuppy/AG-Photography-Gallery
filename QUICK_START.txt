@@ -1,0 +1,92 @@
+========================================
+IMAGE GALLERY CMS - QUICK START GUIDE
+========================================
+
+YOUR SITE IS READY! Here's how to access it:
+
+OPTION 1: DIRECT ACCESS (Works Right Now!)
+==========================================
+Open your browser and go to:
+
+→ http://localhost/AG_Phtography/public/admin/login.php
+
+This will take you to the admin login page.
+
+Default credentials:
+Username: admin
+Password: admin123
+
+
+OPTION 2: CLEAN URLs (Requires 5-minute setup)
+===============================================
+Follow these steps for cleaner URLs like http://gallery.local
+
+1. EDIT APACHE CONFIG
+   - Open XAMPP Control Panel
+   - Click "Config" button next to Apache
+   - Choose "Apache (httpd-vhosts.conf)"
+   - Scroll to the bottom
+   - Copy and paste the content from "gallery-vhost.conf" file
+   - Save and close
+
+2. EDIT HOSTS FILE
+   - Open Notepad as Administrator
+   - File → Open → C:\Windows\System32\drivers\etc\hosts
+   - Add this line at the end:
+     127.0.0.1 gallery.local
+   - Save and close
+
+3. RESTART APACHE
+   - In XAMPP, click "Stop" for Apache
+   - Wait 2 seconds
+   - Click "Start" for Apache
+
+4. ACCESS YOUR SITE
+   - Open browser: http://gallery.local/admin/login.php
+
+
+DATABASE SETUP
+==============
+1. Start MySQL in XAMPP Control Panel
+2. Open phpMyAdmin: http://localhost/phpmyadmin
+3. Click "New" to create database
+4. Database name: image_gallery_cms
+5. Click "Create"
+6. Select the database
+7. Click "Import" tab
+8. Choose file: config/schema.sql
+9. Click "Go"
+
+
+FIRST TIME LOGIN
+================
+1. Go to: http://localhost/AG_Phtography/public/admin/login.php
+   (or http://gallery.local/admin/login.php if you set up virtual host)
+
+2. Login with:
+   Username: admin
+   Password: admin123
+
+3. You'll see the admin dashboard
+
+4. Click "Upload" to add your first image
+
+
+TROUBLESHOOTING
+===============
+Problem: "Not Found" error
+Solution: Make sure Apache is running in XAMPP
+
+Problem: "Database connection failed"
+Solution: Start MySQL in XAMPP and create the database
+
+Problem: Can't login
+Solution: Run setup.php first to create admin user
+
+Problem: Upload doesn't work
+Solution: Make sure "uploads" folder exists and has write permissions
+
+
+NEED MORE HELP?
+===============
+Check SETUP_INSTRUCTIONS.md for detailed setup guide

@@ -1,0 +1,134 @@
+# Environment configuration
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Uploaded files and media
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+public/admin/uploads/media/*
+!public/admin/uploads/media/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+.phpintel/
+.buildpath
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+logs/*
+!logs/.gitkeep
+*.log.*
+
+# Temporary files
+tmp/
+temp/
+cache/
+*.tmp
+*.bak
+*.backup
+*~
+*.swp
+
+# Composer
+vendor/
+composer.phar
+composer.lock
+
+# PHP
+*.cache
+.phpunit.result.cache
+.php_cs.cache
+
+# Development and debug files (keep in repo for reference but exclude from production)
+# Uncomment these for production deployment
+# test_*.php
+# *_test.php
+# *_debug.php
+# check_*.php
+# fix_*.php
+# create_*.php
+# rebuild_*.php
+# reset_*.php
+# update_*.php
+# refetch_*.php
+# save_*.php
+# simple_*.html
+# output.txt
+
+# Deployment archives
+*.tar.gz
+*.zip
+*.rar
+deploy/*.tar.gz
+deploy/*.zip
+
+# Build artifacts
+dist/
+build/
+
+# Documentation (keep essential docs only)
+# Uncomment to exclude development docs
+# docs/TASK_*.md
+# docs/*_SUMMARY.md
+# *_SUMMARY.md
+# DEPLOYMENT_INFO.txt
+
+# Server configuration (customize per environment)
+gallery-vhost.conf
+*.conf
+!.htaccess
+
+# Windows batch files (development only - uncomment for production)
+# *.bat
+# !deploy/*.bat
+
+# Development sandbox (if not needed in production)
+# dev-sandbox/
+
+# Kiro IDE files (if using Kiro)
+.kiro/
+
+# Node modules (if using any frontend build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python virtual environments (if using any Python tools)
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Database dumps (never commit these)
+*.sql.gz
+*.sql.zip
+backup/
+backups/
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+secrets/

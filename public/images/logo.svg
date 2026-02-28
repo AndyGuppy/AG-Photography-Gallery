@@ -1,0 +1,69 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Camera Lens Outer Ring -->
+  <circle cx="30" cy="30" r="28" fill="url(#lensGradient)" stroke="url(#metalGradient)" stroke-width="2"/>
+  
+  <!-- Lens Glass with Reflection -->
+  <circle cx="30" cy="30" r="24" fill="url(#glassGradient)" opacity="0.9"/>
+  
+  <!-- Lens Aperture Blades -->
+  <g opacity="0.3">
+    <path d="M30 10 L35 20 L25 20 Z" fill="#1a1a2e"/>
+    <path d="M45 20 L40 28 L42 18 Z" fill="#1a1a2e"/>
+    <path d="M50 30 L42 32 L48 25 Z" fill="#1a1a2e"/>
+    <path d="M45 40 L40 32 L48 35 Z" fill="#1a1a2e"/>
+    <path d="M30 50 L35 40 L25 40 Z" fill="#1a1a2e"/>
+    <path d="M15 40 L20 32 L12 35 Z" fill="#1a1a2e"/>
+    <path d="M10 30 L18 28 L12 25 Z" fill="#1a1a2e"/>
+    <path d="M15 20 L20 28 L18 18 Z" fill="#1a1a2e"/>
+  </g>
+  
+  <!-- Kingfisher Silhouette Reflection -->
+  <g opacity="0.6" transform="translate(30, 30)">
+    <!-- Bird body -->
+    <ellipse cx="0" cy="0" rx="8" ry="5" fill="url(#kingfisherGradient)"/>
+    <!-- Head -->
+    <circle cx="-6" cy="-2" r="3" fill="url(#kingfisherGradient)"/>
+    <!-- Beak -->
+    <path d="M-9 -2 L-12 -1 L-9 -3 Z" fill="#d4a574"/>
+    <!-- Wing -->
+    <path d="M-2 0 Q2 -4 6 -2 Q4 2 0 2 Z" fill="url(#kingfisherGradient)" opacity="0.8"/>
+    <!-- Tail -->
+    <path d="M6 0 L10 -1 L10 1 Z" fill="url(#kingfisherGradient)"/>
+  </g>
+  
+  <!-- Lens Highlight -->
+  <ellipse cx="22" cy="22" rx="8" ry="12" fill="white" opacity="0.15" transform="rotate(-45 22 22)"/>
+  
+  <!-- Lens Ring Details -->
+  <circle cx="30" cy="30" r="26" fill="none" stroke="url(#metalGradient)" stroke-width="0.5" opacity="0.5"/>
+  <circle cx="30" cy="30" r="23" fill="none" stroke="#ffffff" stroke-width="0.3" opacity="0.2"/>
+  
+  <defs>
+    <!-- Lens Gradient -->
+    <radialGradient id="lensGradient">
+      <stop offset="0%" stop-color="#2a2a3e"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </radialGradient>
+    
+    <!-- Metal Ring Gradient -->
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8b9a"/>
+      <stop offset="50%" stop-color="#c0c0d0"/>
+      <stop offset="100%" stop-color="#6a6a7a"/>
+    </linearGradient>
+    
+    <!-- Glass Gradient -->
+    <radialGradient id="glassGradient">
+      <stop offset="0%" stop-color="#4a5568" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#2d3748" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a202c" stop-opacity="0.8"/>
+    </radialGradient>
+    
+    <!-- Kingfisher Gradient -->
+    <linearGradient id="kingfisherGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+</svg>

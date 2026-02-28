@@ -1,0 +1,18 @@
+# Root .htaccess - Redirect all requests to public directory
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Allow direct access to uploads folder (don't redirect to public)
+    RewriteCond %{REQUEST_URI} ^/uploads/
+    RewriteRule ^ - [L]
+    
+    # Redirect everything else to public directory
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Deny access to sensitive directories (but allow uploads)
+<FilesMatch "^(config|src)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
